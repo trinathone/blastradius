@@ -1,0 +1,2 @@
+Replaced the marker in `tests/test_blastradius.py` with the TestNeverModifies property test, the six-case TestCLI class, the json/subprocess imports they need, and the `__main__` guard.
+EXIT:0

@@ -1,0 +1,2 @@
+Added the substitution branch to `tokenize` in `blastradius.py:85`, so `$(...)`, `<(...)` and `>(...)` now stay inside one WORD token and reach `expand_word`, which raises Unresolvable.
+EXIT:0
